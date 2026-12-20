@@ -1,0 +1,2 @@
+# No third-party Python dependencies are required.
+# Python 3.10+ is sufficient. Fonts are loaded optionally via Google Fonts.
